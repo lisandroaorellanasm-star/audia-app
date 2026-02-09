@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stitch - Support</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Stitch <span>BETA</span></div>
+        <nav>
+            <a href="index.html">Settings</a>
+            <a href="gallery.html">Logs</a>
+            <a href="contact.html" class="active">Support</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <span class="back-arrow"><i class="fas fa-arrow-left"></i></span> Contact Support
+        </div>
+
+        <section class="card"
+            style="background-color: var(--card-bg); padding: 2rem; border: 1px solid var(--border-color);">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" value="lisan@example.com" readonly
+                        style="opacity:0.7; cursor:not-allowed;">
+                    <p style="font-size:0.75rem; color:#9aa0a6; margin-top:0.25rem;">Support replies will be sent to
+                        your registered email.</p>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Describe your issue..."></textarea>
+                </div>
+                <div style="text-align: right;">
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

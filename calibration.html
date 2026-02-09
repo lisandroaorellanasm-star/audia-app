@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AudiA - Calibration</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="mobile-frame">
+        <div class="header">
+            <div class="logo" style="font-size:0.9rem; color:#888;">
+                <i class="fas fa-arrow-left" onclick="history.back()"
+                    style="cursor:pointer; color:white; margin-right:12px;"></i>
+                <i class="fas fa-microphone-alt logo-icon" style="font-size:0.9rem;"></i> AudiA
+            </div>
+            <div style="font-size:0.8rem; font-weight:700;">9:41</div>
+        </div>
+
+        <h1>Voice Calibration <span style="font-size:0.9rem; color:#555; vertical-align:middle; margin-left:8px;">STEP 2
+                / 3</span></h1>
+        <div style="width:40px; height:4px; background:var(--primary-lime); margin-bottom:24px;"></div>
+
+        <p class="subtitle">How will you use AudiA?<br>Select your primary workspace for AudiA voice calibration.</p>
+
+        <div class="option-card">
+            <div class="option-icon"><i class="fas fa-building"></i></div>
+            <div class="option-text">
+                <h3>Quiet Office</h3>
+                <p>Low background noise. High precision.</p>
+            </div>
+        </div>
+
+        <div class="option-card active" style="border-color:#555;">
+            <div class="option-icon"><i class="fas fa-hiking" style="color:var(--primary-lime);"></i></div>
+            <div class="option-text">
+                <h3 style="color:white;">On-the-go</h3>
+                <p>Outdoor ambience and movement.</p>
+            </div>
+        </div>
+
+        <div class="option-card">
+            <div class="option-icon"><i class="fas fa-users"></i></div>
+            <div class="option-text">
+                <h3>Meeting Room</h3>
+                <p>Multiple voices and echo cancellation.</p>
+            </div>
+        </div>
+
+        <div style="margin-top:32px;">
+            <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+                <h3 style="font-size:1rem;">Connect Calendar</h3>
+                <span
+                    style="font-size:0.7rem; color:#888; letter-spacing:1px; text-transform:uppercase;">Optional</span>
+            </div>
+            <p style="font-size:0.8rem; color:#888; margin-bottom:24px;">Dictate notes directly into your schedule.</p>
+        </div>
+
+        <a href="checkout.html" class="btn-cta" style="text-decoration:none;">
+            NEXT: START CALIBRATION
+        </a>
+
+        <div class="option-card" style="margin-top:24px; border:1px solid #222; background:transparent;">
+            <div class="option-icon" style="background:transparent;"><i class="fas fa-shield-alt"
+                    style="color:#555;"></i></div>
+            <div class="option-text">
+                <p style="font-size:0.65rem; color:#666; line-height:1.4;">Calibration takes about 30 seconds. Your
+                    voice data is encrypted end-to-end to improve your personal transcription accuracy on AudiA.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

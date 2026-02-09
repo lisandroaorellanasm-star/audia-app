@@ -1,0 +1,366 @@
+/* AudiA Design (Stitch Pro) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --app-bg: #000000;
+    --card-bg: #111111;
+    --card-border: #333333;
+    --primary-lime: #DFFF00;
+    /* Neon Lime */
+    --secondary-orange: #FF6600;
+    --text-primary: #ffffff;
+    --text-secondary: #888888;
+    --font-family: 'Inter', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--app-bg);
+    color: var(--text-primary);
+    font-family: var(--font-family);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    /* Mobile Simulator Mode by default for desktop view */
+    background: #222;
+}
+
+/* Mobile Frame Wrapper */
+.mobile-frame {
+    width: 100%;
+    max-width: 390px;
+    /* iPhone width approx */
+    min-height: 100vh;
+    background-color: var(--app-bg);
+    padding: 24px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.logo-icon {
+    color: var(--primary-lime);
+    font-size: 1.2rem;
+}
+
+.close-btn {
+    color: var(--text-secondary);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Progress Tracker */
+.progress-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    position: relative;
+}
+
+.progress-line {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #333;
+    z-index: 0;
+}
+
+.progress-step {
+    width: 8px;
+    height: 8px;
+    background-color: #333;
+    border-radius: 50%;
+    z-index: 1;
+    position: relative;
+}
+
+.progress-step.active {
+    background-color: var(--primary-lime);
+    box-shadow: 0 0 8px var(--primary-lime);
+}
+
+.step-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.6rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+
+/* Hero Text */
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #222;
+    color: var(--primary-lime);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+    line-height: 1.4;
+}
+
+/* Buttons */
+.btn-cta {
+    width: 100%;
+    background-color: var(--primary-lime);
+    color: #000;
+    border: none;
+    padding: 16px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    display: flex;
+    /* Centering content */
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    /* Push to bottom */
+}
+
+.btn-secondary {
+    width: 100%;
+    background-color: transparent;
+    border: 1px solid var(--primary-lime);
+    color: var(--primary-lime);
+    padding: 14px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+.btn-orange {
+    background-color: var(--secondary-orange);
+    color: #fff;
+    border: none;
+}
+
+/* Pricing Toggle */
+.toggle-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.toggle-switch {
+    position: relative;
+    width: 44px;
+    height: 24px;
+    background-color: #333;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 0 8px;
+}
+
+.toggle-knob {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    /* Default Checked State Logic here handled simply */
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+/* Pricing Cards */
+.pricing-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    position: relative;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.pricing-card.selected {
+    border-color: var(--primary-lime);
+    box-shadow: 0 0 10px rgba(223, 255, 0, 0.1);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 12px;
+}
+
+.plan-name {
+    font-weight: 800;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+.plan-price {
+    font-weight: 800;
+    font-size: 1.4rem;
+}
+
+.plan-period {
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+}
+
+.features-list {
+    list-style: none;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.features-list li {
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.check-icon {
+    color: var(--primary-lime);
+}
+
+.popular-badge {
+    position: absolute;
+    top: -10px;
+    right: 16px;
+    background-color: var(--primary-lime);
+    color: #000;
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+/* Customize Screen specific */
+.option-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+}
+
+.option-card:hover,
+.option-card.active {
+    background-color: #222;
+    border-color: #555;
+}
+
+.option-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #222;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-secondary);
+}
+
+.option-text h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.option-text p {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+/* Checkout specific */
+.checkout-summary {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding: 16px 0;
+    border-bottom: 1px solid #222;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    display: block;
+    font-weight: 600;
+}
+
+.text-input {
+    width: 100%;
+    background-color: #111;
+    border: 1px solid #333;
+    padding: 12px;
+    border-radius: 8px;
+    color: #fff;
+    font-family: inherit;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}

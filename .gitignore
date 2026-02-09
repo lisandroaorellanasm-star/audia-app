@@ -1,0 +1,6 @@
+node_modules/
+.env
+config.json
+stitch_mcp_config.json
+.DS_Store
+dist/

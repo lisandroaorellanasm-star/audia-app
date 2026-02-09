@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stitch - Logs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Stitch <span>BETA</span></div>
+        <nav>
+            <a href="index.html">Settings</a>
+            <a href="gallery.html" class="active">Logs</a>
+            <a href="contact.html">Support</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <span class="back-arrow"><i class="fas fa-arrow-left"></i></span> Application Logs
+        </div>
+
+        <section class="gallery-grid">
+            <!-- Simulated Log Entries / Gallery Items -->
+            <div class="gallery-item">
+                <div class="gallery-info">
+                    <h4 class="gallery-title">Request #A102-F</h4>
+                    <p class="gallery-desc">Executed on Feb 8, 2026. Code generation successful.</p>
+                    <div style="margin-top:0.5rem; font-size:0.75rem; color:#f48fb1;">Status: Success</div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-info">
+                    <h4 class="gallery-title">Request #B99-X</h4>
+                    <p class="gallery-desc">Executed on Feb 8, 2026. Refactoring module user_auth.</p>
+                    <div style="margin-top:0.5rem; font-size:0.75rem; color:#f48fb1;">Status: Success</div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-info">
+                    <h4 class="gallery-title">Request #C44-D (Error)</h4>
+                    <p class="gallery-desc">Executed on Feb 7, 2026. Failed to parse MCP config.</p>
+                    <div style="margin-top:0.5rem; font-size:0.75rem; color:#ef5350;">Status: Failed</div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-info">
+                    <h4 class="gallery-title">Analysis #D12-K</h4>
+                    <p class="gallery-desc">Performance audit for gallery module.</p>
+                    <div style="margin-top:0.5rem; font-size:0.75rem; color:#f48fb1;">Status: Success</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

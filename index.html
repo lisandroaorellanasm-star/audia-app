@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AudiA - Choose Plan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="mobile-frame">
+        <div class="header">
+            <div class="logo">
+                <i class="fas fa-microphone-alt logo-icon"></i> AudiA
+            </div>
+            <div class="close-btn"><i class="fas fa-times"></i></div>
+        </div>
+
+        <!-- Progress Steps -->
+        <div class="progress-container">
+            <div class="progress-line"></div>
+            <div class="progress-step active" style="margin-left: 15%;"></div>
+            <div class="progress-step" style="margin-left: 50%;"></div>
+            <div class="progress-step" style="margin-left: 85%;"></div>
+        </div>
+        <div class="step-labels">
+            <span style="color:white; margin-left: 10%;">Plan</span>
+            <span style="margin-left: 5%;">Details</span>
+            <span style="margin-right: 10%;">Pay</span>
+        </div>
+
+        <div style="margin-top: 24px;">
+            <div class="hero-badge"><i class="fas fa-bolt"></i> WORK AT THE SPEED OF THOUGHT</div>
+            <h1>Write 5x faster in every app.</h1>
+            <p class="subtitle">Experience AudiA's world-class dictation. Type with your voice instantly.</p>
+
+            <button class="btn-secondary btn-orange"><i class="fas fa-download"></i> Try AudiA Free</button>
+        </div>
+
+        <div class="toggle-container">
+            <span>MONTHLY</span>
+            <div class="toggle-switch">
+                <div class="toggle-knob" style="transform: translateX(22px);"></div>
+            </div>
+            <span style="color:white;">ANNUAL <span
+                    style="background:#333; padding:2px 4px; border-radius:4px; font-size:0.6rem; color:var(--primary-lime);">-20%</span></span>
+        </div>
+
+        <!-- Pricing Cards -->
+        <a href="#" class="pricing-card" style="text-decoration:none; display:block; border-color:#333;">
+            <div class="card-header">
+                <div class="plan-name">AudiA Basic</div>
+                <div class="plan-price">$0</div>
+            </div>
+            <ul class="features-list">
+                <li><i class="fas fa-check check-icon"></i> 300 mins monthly speed</li>
+                <li><i class="fas fa-check check-icon"></i> Standard AI response</li>
+            </ul>
+        </a>
+
+        <a href="calibration.html" class="pricing-card selected" style="text-decoration:none; display:block;">
+            <div class="popular-badge">POPULAR</div>
+            <div class="card-header">
+                <div class="plan-name">AudiA Pro</div>
+                <div class="plan-price">$10<span class="plan-period">/mo</span></div>
+            </div>
+            <div style="font-size:0.75rem; color:#888; margin-bottom:8px;">Power creators mode</div>
+            <ul class="features-list">
+                <li><i class="fas fa-bolt check-icon" style="color:#ffcc00;"></i> Priority real-time engine</li>
+                <li><i class="fas fa-check check-icon"></i> 1,200 mins ultra-fast</li>
+                <li><i class="fas fa-check check-icon"></i> Advanced AI memory</li>
+            </ul>
+        </a>
+
+        <a href="#" class="pricing-card" style="text-decoration:none; display:block; border-color:#333;">
+            <div class="card-header">
+                <div class="plan-name">AudiA Business</div>
+                <div class="plan-price">$20<span class="plan-period">/mo</span></div>
+            </div>
+            <ul class="features-list">
+                <li><i class="fas fa-check check-icon"></i> 6,000 mins team throughput</li>
+                <li><i class="fas fa-check check-icon"></i> Admin control panel</li>
+            </ul>
+        </a>
+
+        <div style="margin-top:24px; display:flex; justify-content:space-between; align-items:center;">
+            <div style="font-size:0.7rem; color:#888;">
+                SELECTED<br><span style="color:white; font-weight:700;">AUDIA PRO PLAN</span>
+            </div>
+            <a href="calibration.html" class="btn-cta"
+                style="width:auto; padding: 12px 32px; font-size: 0.9rem; margin-top:0;">
+                Next <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div
+            style="font-size:0.6rem; color:#444; text-align:center; margin-top:24px; text-transform:uppercase; letter-spacing:1px;">
+            High-Performance Standards</div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
