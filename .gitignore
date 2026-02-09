@@ -2,5 +2,6 @@ node_modules/
 .env
 config.json
 stitch_mcp_config.json
+SUPABASE_CREDENTIALS.md
 .DS_Store
 dist/
